@@ -3,6 +3,7 @@
 import { AboutCard } from "@/components/AboutCard"
 import { TechBadge } from "@/components/TechBadge"
 import { Github, Linkedin, Mail } from "lucide-react"
+import Image from "next/image"
 import { useState } from "react"
 
 export default function AboutPage() {
@@ -75,9 +76,13 @@ export default function AboutPage() {
                 overflow: "hidden",
               }}
             >
-              <img
-                src="/profile.png"
+              <Image
+                src="/profile.jpg"
                 alt="Silas Rhyneer"
+                width={200}
+                height={200}
+                sizes="200px"
+                priority
                 style={{
                   width: "100%",
                   height: "100%",

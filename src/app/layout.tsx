@@ -39,9 +39,9 @@ export const metadata: Metadata = {
     description: "Software Engineer & AI Specialist",
     images: [
       {
-        url: '/profile.png',
-        width: 1200,
-        height: 630,
+        url: '/profile.jpg',
+        width: 800,
+        height: 800,
         alt: 'Silas Rhyneer',
       },
     ],
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "Silas Rhyneer | Portfolio",
     description: "Software Engineer & AI Specialist",
-    images: ['/profile.png'],
+    images: ['/profile.jpg'],
   },
 };
 
