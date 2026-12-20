@@ -222,51 +222,6 @@ export default function ContactPage() {
         </h2>
         <p
           style={{
-            fontSize: "var(--font-size-md)",
-            color: "var(--color-white)",
-            lineHeight: "1.6",
-            marginBottom: "var(--space-md)",
-          }}
-        >
-          I'm currently seeking:
-        </p>
-        <ul
-          style={{
-            fontSize: "var(--font-size-md)",
-            color: "var(--color-white)",
-            lineHeight: "1.8",
-            listStyle: "none",
-            padding: 0,
-            marginBottom: "var(--space-md)",
-          }}
-        >
-          <li style={{ paddingLeft: "var(--space-md)", position: "relative" }}>
-            <span
-              style={{
-                position: "absolute",
-                left: 0,
-                color: "var(--color-primary)",
-              }}
-            >
-              •
-            </span>
-            Full-time senior engineering or tech lead roles
-          </li>
-          <li style={{ paddingLeft: "var(--space-md)", position: "relative" }}>
-            <span
-              style={{
-                position: "absolute",
-                left: 0,
-                color: "var(--color-primary)",
-              }}
-            >
-              •
-            </span>
-            Selective consulting projects (AI/LLM focused)
-          </li>
-        </ul>
-        <p
-          style={{
             fontSize: "var(--font-size-sm)",
             color: "var(--color-gray-mid)",
           }}

@@ -216,7 +216,7 @@ export default function AboutPage() {
                 Started DMing D&D campaigns young—spent 5 years hand-drawing a 20k×20k pixel fantasy map (first Google result).
               </p>
               <p style={{ color: "var(--color-white)", lineHeight: "1.6" }}>
-                Built 150+ programming projects, most to solve problems I had. Graduated Carleton with CS distinction. Moved to SF in Feb 2025 for the startup energy.
+                Built 150+ programming projects, most to solve problems I had. Graduated Carleton with CS distinction. Moved to SF in Feb 2025 for the startup energy. Now Founding Engineer at Northlight, building crouter, the agent runtime behind Northlight's cloud agents.
               </p>
             </div>
           }
@@ -232,7 +232,7 @@ export default function AboutPage() {
                 At Carleton I focused on AI/ML, graduated with distinction for my senior capstone (custom LLM with highway model architecture, pre-GPT era). Built stock market predictors, computer vision algorithms, whatever seemed interesting. 150+ programming projects—most of them experiments, some still running.
               </p>
               <p style={{ color: "var(--color-white)", lineHeight: "1.6" }}>
-                Now I'm in SF working with startups like Mimetic ($1.5M raised) and building tools in the Claude Code ecosystem. Looking for senior engineering or tech lead roles where complex problems and fast execution matter.
+                Now I'm in SF as Founding Engineer at Northlight, building crouter, the agent runtime behind Northlight's cloud agents.
               </p>
             </div>
           }
@@ -464,92 +464,6 @@ export default function AboutPage() {
                     Alaska camping, fishing, skiing, flying, hiking. Grew up on boats & planes
                   </p>
                 </div>
-              </div>
-            </div>
-          }
-        />
-
-        {/* Goals Card - Full Width */}
-        <AboutCard
-          id="goals"
-          icon=""
-          title="WHAT I'M LOOKING FOR"
-          isExpanded={expandedCard === "goals"}
-          onToggle={() => toggleCard("goals")}
-          style={{ gridColumn: "1 / -1" }}
-          previewContent={
-            <div>
-              <p style={{ color: "var(--color-white)", lineHeight: "1.6" }}>
-                Looking for senior engineering or tech lead roles where I can own hard technical problems—DevTools, AI infrastructure, or high-growth startups that move fast.
-              </p>
-            </div>
-          }
-          fullContent={
-            <div>
-              <p style={{ color: "var(--color-white)", lineHeight: "1.6", marginBottom: "var(--space-md)" }}>
-                I want a senior engineering or tech lead role where I can own complex technical problems end-to-end. Not just implement—architect, optimize, and ship.
-              </p>
-              <p style={{ color: "var(--color-white)", lineHeight: "1.6", marginBottom: "var(--space-md)" }}>
-                I build things that seem impossible at first. Systems that create those magic moments for users. Tools that developers actually want to use.
-              </p>
-              <p style={{ color: "var(--color-white)", lineHeight: "1.6", marginBottom: "var(--space-md)" }}>
-                <strong>Environments I thrive in:</strong>
-              </p>
-              <ul style={{ color: "var(--color-white)", lineHeight: "1.8", marginBottom: "var(--space-lg)", paddingLeft: "var(--space-lg)", listStyleType: "disc" }}>
-                <li>DevTools companies building the future of software development</li>
-                <li>Early-stage startups tackling hard technical problems with AI</li>
-                <li>High-growth companies where fast execution and innovation matter</li>
-              </ul>
-              <p style={{ color: "var(--color-white)", lineHeight: "1.6", marginBottom: "var(--space-lg)" }}>
-                What I bring: fast execution, obsessive optimization, full-stack AI expertise, and a track record of solving hard problems.
-              </p>
-              <div style={{ display: "flex", gap: "var(--space-md)", flexWrap: "wrap" }}>
-                <a
-                  href="/timeline"
-                  className="uppercase font-bold transition-all duration-150 inline-block"
-                  style={{
-                    fontSize: "var(--font-size-sm)",
-                    padding: "var(--space-sm) var(--space-md)",
-                    background: "var(--color-white)",
-                    color: "var(--color-black)",
-                    border: "2px solid var(--color-black)",
-                    textDecoration: "none",
-                    boxShadow: "4px 4px 0 var(--color-black)",
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.transform = "translate(2px, 2px)"
-                    e.currentTarget.style.boxShadow = "2px 2px 0 var(--color-black)"
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.transform = "translate(0, 0)"
-                    e.currentTarget.style.boxShadow = "4px 4px 0 var(--color-black)"
-                  }}
-                >
-                  View My Timeline →
-                </a>
-                <a
-                  href="/contact"
-                  className="uppercase font-bold transition-all duration-150 inline-block"
-                  style={{
-                    fontSize: "var(--font-size-sm)",
-                    padding: "var(--space-sm) var(--space-md)",
-                    background: "var(--color-primary)",
-                    color: "var(--color-black)",
-                    border: "2px solid var(--color-black)",
-                    textDecoration: "none",
-                    boxShadow: "4px 4px 0 var(--color-black)",
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.transform = "translate(2px, 2px)"
-                    e.currentTarget.style.boxShadow = "2px 2px 0 var(--color-black)"
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.transform = "translate(0, 0)"
-                    e.currentTarget.style.boxShadow = "4px 4px 0 var(--color-black)"
-                  }}
-                >
-                  Contact Me →
-                </a>
               </div>
             </div>
           }

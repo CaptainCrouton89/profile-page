@@ -2,16 +2,22 @@ import { TimelineEntry } from "@/types/timeline";
 
 export const timelineEntries: TimelineEntry[] = [
   {
-    id: "2025-present",
-    date: "2025 - Present",
+    id: "northlight",
+    date: "Present",
+    title: "Northlight - Founding Engineer",
+    description:
+      "Founding Engineer at Northlight in San Francisco. I build crouter, the agent runtime behind Northlight's cloud agents.",
+    skills: ["Agent Runtimes", "AI Infrastructure", "DevTools", "TypeScript"],
+    links: [{ label: "Contact Me", href: "/contact" }],
+  },
+  {
+    id: "2025-sf",
+    date: "2025",
     title: "San Francisco - Building the Future",
     description:
-      "Moved to SF in February for the startup energy. Selectively taking on consulting projects while seeking full-time senior engineering or tech lead roles.",
+      "Moved to SF in February for the startup energy. Selectively took on consulting projects.",
     skills: ["AI Infrastructure", "DevTools", "Full-Stack", "LLM Integration"],
-    links: [
-      { label: "View Client Work", href: "/client-work" },
-      { label: "Contact Me", href: "/contact" },
-    ],
+    links: [{ label: "View Client Work", href: "/client-work" }],
   },
   {
     id: "2025-mimetic",
