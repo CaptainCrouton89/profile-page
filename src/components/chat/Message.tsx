@@ -14,7 +14,7 @@ const Message: React.FC<MessageProps> = ({ role, content }) => {
   return (
     <div
       className={cn(
-        'flex flex-col max-w-[70%]',
+        'flex flex-col max-w-[90%] md:max-w-[70%]',
         isUser ? 'self-end' : 'self-start'
       )}
       style={{ animation: 'messageSlideIn 0.3s ease-out' }}

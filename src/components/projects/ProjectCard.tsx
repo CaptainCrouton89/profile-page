@@ -43,6 +43,7 @@ export default function ProjectCard({
           display: "flex",
           justifyContent: "space-between",
           alignItems: "flex-start",
+          flexWrap: "wrap",
           gap: "var(--space-md)",
           marginBottom: "var(--space-sm)",
         }}

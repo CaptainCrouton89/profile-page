@@ -59,7 +59,7 @@ export default function ChatInterface() {
         ref={messagesContainerRef}
         className="absolute inset-0 overflow-y-auto flex flex-col"
       >
-        <div className="flex flex-col gap-6 px-8 py-12 pb-32 max-w-[900px] w-full mx-auto min-h-min">
+        <div className="flex flex-col gap-6 px-4 md:px-8 py-12 pb-32 max-w-[900px] w-full mx-auto min-h-min">
         {/* Quick Questions - Only show when no user messages */}
         {messages.filter(m => m.role === 'user').length === 0 && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-6">
@@ -96,7 +96,7 @@ export default function ChatInterface() {
               <div key={message.id} className="flex flex-col gap-2">
                 {/* Show tool invocations */}
                 {toolInvocations.length > 0 && (
-                  <div className="flex flex-col max-w-[70%] self-start gap-2">
+                  <div className="flex flex-col max-w-[90%] md:max-w-[70%] self-start gap-2">
                     <div className="text-xs font-bold uppercase tracking-wider opacity-70">
                       AI ASSISTANT
                     </div>
@@ -148,7 +148,7 @@ export default function ChatInterface() {
 
         {/* Loading indicator */}
         {isLoading && (
-          <div className="flex flex-col max-w-[70%] self-start">
+          <div className="flex flex-col max-w-[90%] md:max-w-[70%] self-start">
             <div className="text-xs font-bold uppercase tracking-wider mb-1 opacity-70">
               AI ASSISTANT
             </div>

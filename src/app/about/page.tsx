@@ -15,10 +15,10 @@ export default function AboutPage() {
 
   return (
     <main
+      className="px-4 py-10 md:px-8 md:py-16"
       style={{
         maxWidth: "1400px",
         margin: "0 auto",
-        padding: "var(--space-3xl) var(--space-xl)",
       }}
     >
       {/* Header */}
@@ -42,10 +42,9 @@ export default function AboutPage() {
 
       {/* Bento Grid */}
       <div
+        className="grid grid-cols-1 md:grid-cols-2"
         style={{
-          display: "grid",
           gap: "var(--space-xl)",
-          gridTemplateColumns: "repeat(2, 1fr)",
         }}
       >
         {/* Profile Card - Always Visible, Full Width */}
@@ -59,11 +58,9 @@ export default function AboutPage() {
           }}
         >
           <div
+            className="flex flex-col items-start md:flex-row md:items-center"
             style={{
-              display: "flex",
-              flexDirection: "row",
               gap: "var(--space-xl)",
-              alignItems: "center",
             }}
           >
             {/* Profile Photo */}

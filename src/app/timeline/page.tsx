@@ -5,10 +5,10 @@ export default function TimelinePage() {
 
   return (
     <main
+      className="px-4 py-10 md:px-8 md:py-16"
       style={{
         maxWidth: "1400px",
         margin: "0 auto",
-        padding: "var(--space-3xl) var(--space-xl)",
       }}
     >
       {/* Header */}

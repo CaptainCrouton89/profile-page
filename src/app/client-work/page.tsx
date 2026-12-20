@@ -3,10 +3,10 @@ import { ClientWorkCard } from "@/components/ClientWorkCard"
 export default function ClientWorkPage() {
   return (
     <main
+      className="px-4 py-10 md:px-8 md:py-16"
       style={{
         maxWidth: "1200px",
         margin: "0 auto",
-        padding: "var(--space-3xl) var(--space-xl)",
       }}
     >
       {/* Header */}

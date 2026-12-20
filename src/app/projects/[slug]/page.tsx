@@ -33,10 +33,10 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
   return (
     <main
+      className="px-4 py-10 md:px-8 md:py-16"
       style={{
         maxWidth: "1400px",
         margin: "0 auto",
-        padding: "var(--space-3xl) var(--space-xl)",
       }}
     >
       {/* Breadcrumb */}
@@ -208,9 +208,8 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
       {/* The Story + Quick Stats Row */}
       <div
+        className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr]"
         style={{
-          display: "grid",
-          gridTemplateColumns: "1.5fr 1fr",
           gap: "var(--space-3xl)",
         }}
       >
@@ -326,9 +325,8 @@ export default function ProjectPage({ params }: ProjectPageProps) {
 
       {/* Challenges + Features/Impact Row */}
       <div
+        className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr]"
         style={{
-          display: "grid",
-          gridTemplateColumns: "1.5fr 1fr",
           gap: "var(--space-3xl)",
         }}
       >

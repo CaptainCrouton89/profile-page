@@ -32,13 +32,12 @@ export function ClientWorkCard({
 }: ClientWorkCardProps) {
   return (
     <div
-      className="transition-transform duration-150"
+      className={`transition-transform duration-150 ${image ? "flex flex-col md:flex-row" : "block"}`}
       style={{
         border: "var(--border-width) solid var(--color-black)",
         boxShadow: "6px 6px 0 var(--color-black)",
         padding: featured ? "var(--space-xl)" : "var(--space-lg)",
         background: "var(--color-surface)",
-        display: image ? "flex" : "block",
         gap: image ? "var(--space-xl)" : "0",
         alignItems: image ? "stretch" : "normal",
       }}
@@ -180,11 +179,8 @@ export function ClientWorkCard({
       {/* Image */}
       {image && (
         <div
+          className="w-full max-w-[300px] aspect-square md:w-[300px] md:min-w-[300px]"
           style={{
-            width: "300px",
-            height: "300px",
-            minWidth: "300px",
-            minHeight: "300px",
             position: "relative",
             flexShrink: 0,
             border: "var(--border-width) solid var(--color-black)",
@@ -197,6 +193,7 @@ export function ClientWorkCard({
             src={image}
             alt={title}
             fill
+            sizes="300px"
             style={{ objectFit: "cover" }}
           />
         </div>
