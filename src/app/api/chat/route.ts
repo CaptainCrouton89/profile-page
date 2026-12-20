@@ -1,9 +1,20 @@
-import { openai } from '@ai-sdk/openai';
+import { createOpenAI } from '@ai-sdk/openai';
 import { streamText } from 'ai';
 import { systemPrompt } from '@/lib/ai/prompts';
 import { tools } from '@/lib/ai/tools';
 
 export const maxDuration = 30;
+
+// gpt-6-luna only accepts function tools on chat completions when
+// reasoning_effort is 'none', and this SDK version cannot set that field.
+const openai = createOpenAI({
+  fetch: async (url, init) => {
+    if (typeof init?.body === 'string') {
+      init = { ...init, body: JSON.stringify({ ...JSON.parse(init.body), reasoning_effort: 'none' }) };
+    }
+    return fetch(url, init);
+  },
+});
 
 const messageHistory = new Map<string, number>();
 const RATE_LIMIT = 20;
