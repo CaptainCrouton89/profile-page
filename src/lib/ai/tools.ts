@@ -51,7 +51,7 @@ export const tools = {
 
         // Search user's repositories
         let url =
-          "https://api.github.com/user/repos?sort=updated&per_page=" +
+          "https://api.github.com/user/repos?visibility=public&sort=updated&per_page=" +
           Math.min(limit, 30);
 
         const response = await fetch(url, {
@@ -197,7 +197,7 @@ export const tools = {
         } else {
           // Get commits from all recent repositories
           const reposResponse = await fetch(
-            "https://api.github.com/user/repos?sort=updated&per_page=10",
+            "https://api.github.com/user/repos?visibility=public&sort=updated&per_page=10",
             {
               headers: {
                 Authorization: `token ${token}`,
