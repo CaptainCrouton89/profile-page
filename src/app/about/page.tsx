@@ -216,7 +216,7 @@ export default function AboutPage() {
                 Started DMing D&D campaigns young—spent 5 years hand-drawing a 20k×20k pixel fantasy map (first Google result).
               </p>
               <p style={{ color: "var(--color-white)", lineHeight: "1.6" }}>
-                Built 150+ programming projects, most to solve problems I had. Graduated Carleton with CS distinction. Moved to SF in Feb 2025 for the startup energy. Now Founding Engineer at Northlight, building crouter, the agent runtime behind Northlight's cloud agents.
+                Built 150+ programming projects, most to solve problems I had. Graduated Carleton with CS distinction. Moved to SF in Feb 2025 for the startup energy. Now cofounder of Northlight, building crouter, the agent runtime behind Northlight's cloud agents.
               </p>
             </div>
           }
@@ -232,7 +232,7 @@ export default function AboutPage() {
                 At Carleton I focused on AI/ML, graduated with distinction for my senior capstone (custom LLM with highway model architecture, pre-GPT era). Built stock market predictors, computer vision algorithms, whatever seemed interesting. 150+ programming projects—most of them experiments, some still running.
               </p>
               <p style={{ color: "var(--color-white)", lineHeight: "1.6" }}>
-                Now I'm in SF as Founding Engineer at Northlight, building crouter, the agent runtime behind Northlight's cloud agents.
+                Now I'm in SF as cofounder of Northlight, building crouter, the agent runtime behind Northlight's cloud agents.
               </p>
             </div>
           }

@@ -4,9 +4,9 @@ export const timelineEntries: TimelineEntry[] = [
   {
     id: "northlight",
     date: "Present",
-    title: "Northlight - Founding Engineer",
+    title: "Northlight - Cofounder",
     description:
-      "Founding Engineer at Northlight in San Francisco. I build crouter, the agent runtime behind Northlight's cloud agents.",
+      "Cofounder of Northlight in San Francisco. I build crouter, the agent runtime behind Northlight's cloud agents.",
     skills: ["Agent Runtimes", "AI Infrastructure", "DevTools", "TypeScript"],
     links: [{ label: "Contact Me", href: "/contact" }],
   },
